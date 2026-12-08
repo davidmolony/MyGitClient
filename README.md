@@ -1,5 +1,12 @@
 # gitgraph
 
+## Preface
+I take very little credit for this one, I just got really frustrated with the available git clients that crash, don't refresh, list projects across the top so only 5 or 6 projects can be seen... don't even include a visual of the repo, hide GIT functions
+"Hey Claude, make me a python based git that ...." 
+That's what this is. Hope it helps.
+
+For my motor control code, I curate exactly and hand write core functionality (and stopped putting it publicly online several years ago), this... I have never even openned the code in a text viewer.
+
 A small git client: commit graph of all branches, plus fetch, pull, push, branch, checkout, merge, stash, stage and commit. Every button runs the system `git` and the terminal pane on the right shows each command with its output and a one-line note on what it does.
 
 ## Run
