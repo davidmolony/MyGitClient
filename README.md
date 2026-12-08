@@ -33,3 +33,7 @@ Needs Python 3, Git 2.31 or newer on PATH, and `pip install pywebview`. Without 
 - `--install` creates the Start Menu shortcut. The shortcut and the window share the app ID `gitgraph.app`, so a taskbar pin starts gitgraph rather than Python or Edge.
 
 The server listens on 127.0.0.1 only and checks a per-run token on every request. Recent repositories are kept in `%USERPROFILE%\.gitgraph.json`.
+
+## Credits
+
+Written by Claude (Anthropic), working in Claude Code, from a one-line request for a git client that isn't slow, crashy and irritating. I asked for features and tested it on my own repositories as it went; the design and the code are Claude's.
